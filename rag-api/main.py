@@ -1,6 +1,7 @@
 import logging
 import os
 from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from pypdf import PdfReader
 from rag import process_pdf_text, answer_query
@@ -13,6 +14,14 @@ app = FastAPI(
     title="RAG API",
     description="Ask questions about the document using RAG + GPT",
     version="1.0.0"
+)
+#cors added here as of 9/4/26
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 class QueryRequest(BaseModel):

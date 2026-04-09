@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap');
+
+:root {
+  --color-black: #050505;
+  --color-gold: #D4AF37;
+  --color-gold-dark: #AA8A2A;
+  --color-gold-light: #F3E5AB;
+  --color-gray: #1E1E1E;
+  --color-gray-light: #333333;
+  --color-text: #F5F5F5;
+  
+  --copilot-kit-primary-color: #D4AF37;
+  --copilot-kit-background-color: #050505;
+  --copilot-kit-secondary-background: #1E1E1E;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-black);
+  color: var(--color-text);
+  font-family: 'Outfit', sans-serif;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--color-gold);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--color-gold-light);
+}
+
+button {
+  font-family: inherit;
+}
+
+/* Luxurious Styling */
+.glass-panel {
+  background: rgba(30, 30, 30, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(to right, var(--color-gold-light), var(--color-gold), var(--color-gold-dark));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+}
+
+.lux-button {
+  background: linear-gradient(135deg, var(--color-gold-dark), var(--color-gold));
+  color: var(--color-black);
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}
+
+.lux-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.5);
+}
+
+/* CopilotKit overrides for a lux feel */
+.copilotKitPopup {
+  border: 1px solid var(--color-gold) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 40px rgba(212, 175, 55, 0.15) !important;
+}
+
+.copilotKitHeader {
+  background: linear-gradient(135deg, var(--color-black), var(--color-gray)) !important;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.3) !important;
+  color: var(--color-gold) !important;
+  font-family: 'Outfit', sans-serif !important;
+}
+
+
+
+.copilotKitMessage {
+  border-radius: 8px !important;
+}
+
+.copilotKitMessage.user {
+  background: var(--color-gold) !important;
+  color: var(--color-black) !important;
+}
+
+.copilotKitMessage.ai {
+  background: var(--color-gray) !important;
+  color: var(--color-text) !important;
+  border: 1px solid rgba(212, 175, 55, 0.2) !important;
+}
+
+.copilotKitInput {
+  background: var(--color-gray) !important;
+  color: var(--color-text) !important;
+  border: 1px solid rgba(212, 175, 55, 0.4) !important;
+}
+
+.copilotKitInput:focus {
+  border-color: var(--color-gold) !important;
+  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.2) !important;
+}
+
+.copilotKitButton {
+  background: var(--color-gold) !important;
+  color: var(--color-black) !important;
+}
