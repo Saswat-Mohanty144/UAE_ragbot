@@ -119,7 +119,24 @@ button {
   box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.2) !important;
 }
 
+.copilotKitInput > textarea {
+  color: white !important;
+}
+
 .copilotKitButton {
   background: var(--color-gold) !important;
   color: var(--color-black) !important;
+}
+
+/* Fix for chat scrollability */
+.copilotKitWindow > div:not(.copilotKitHeader) {
+  display: flex !important;
+  flex-direction: column !important;
+  height: calc(100% - 56px) !important; /* 56px is the height of the chat header */
+  overflow: hidden !important;
+}
+
+.copilotKitMessages {
+  flex: 1 !important;
+  overflow-y: auto !important;
 }
